@@ -1,0 +1,10 @@
+venv/
+.env
+inputs/
+outputs/
+loras/
+__pycache__/
+*.pyc
+*.log
+.DS_Store
+curl.txt
